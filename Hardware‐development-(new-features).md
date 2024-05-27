@@ -1,0 +1,1 @@
+Here, we will keep a documentation of all new features added to the robot's hardware.
