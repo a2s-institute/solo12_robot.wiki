@@ -1,0 +1,1 @@
+Here we will keep a documentation of all (stable) hardware improvements that have been performed on the robot.
